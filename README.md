@@ -2,6 +2,10 @@
 
 Affordable, open-source, climate-adapted thermal-imaging UAV platform for search and rescue.
 
+**[Read the Snowy Owl project brief](PROJECT-BRIEF.md)** · December 28, 2026
+
+See the estimated $1,200 hardware budget, how the thermal and visible cameras work together, and what remains to be tested in cold weather.
+
 BALDR aims to extend the useful life of the 3DR Solo with accessible thermal imaging and modern companion computing. The design goal is an affordable platform for smaller organizations; cost and operational performance have not yet been validated.
 
 ## Aircraft family
